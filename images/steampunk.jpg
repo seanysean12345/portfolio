@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d1b0e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a0f05;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#grad6)"/>
+  <!-- Gear wheels -->
+  <circle cx="250" cy="200" r="80" fill="none" stroke="#c9a227" stroke-width="8"/>
+  <circle cx="250" cy="200" r="30" fill="none" stroke="#c9a227" stroke-width="6"/>
+  <circle cx="250" cy="200" r="15" fill="#c9a227"/>
+  <!-- Gear teeth -->
+  <rect x="245" y="110" width="10" height="20" fill="#c9a227"/>
+  <rect x="245" y="270" width="10" height="20" fill="#c9a227"/>
+  <rect x="160" y="195" width="20" height="10" fill="#c9a227"/>
+  <rect x="320" y="195" width="20" height="10" fill="#c9a227"/>
+  <rect x="185" y="135" width="15" height="15" fill="#c9a227" transform="rotate(45 192 142)"/>
+  <rect x="300" y="135" width="15" height="15" fill="#c9a227" transform="rotate(-45 307 142)"/>
+  <rect x="185" y="250" width="15" height="15" fill="#c9a227" transform="rotate(-45 192 257)"/>
+  <rect x="300" y="250" width="15" height="15" fill="#c9a227" transform="rotate(45 307 257)"/>
+  <!-- Second gear -->
+  <circle cx="550" cy="300" r="60" fill="none" stroke="#8b7355" stroke-width="6"/>
+  <circle cx="550" cy="300" r="20" fill="#8b7355"/>
+  <!-- Pipes -->
+  <rect x="300" y="280" width="200" height="20" fill="#6b5344" rx="5"/>
+  <rect x="300" y="310" width="20" height="80" fill="#6b5344" rx="3"/>
+  <circle cx="320" cy="350" r="12" fill="#c9a227"/>
+  <!-- Steam elements -->
+  <ellipse cx="350" cy="150" rx="20" ry="10" fill="#888" opacity="0.3"/>
+  <ellipse cx="380" cy="120" rx="15" ry="8" fill="#888" opacity="0.2"/>
+  <ellipse cx="330" cy="100" rx="12" ry="6" fill="#888" opacity="0.15"/>
+  <!-- Clock face -->
+  <circle cx="550" cy="180" r="40" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <line x1="550" y1="180" x2="550" y2="155" stroke="#c9a227" stroke-width="3"/>
+  <line x1="550" y1="180" x2="565" y2="185" stroke="#c9a227" stroke-width="2"/>
+  <circle cx="550" cy="180" r="4" fill="#c9a227"/>
+  <!-- Decorative rivets -->
+  <circle cx="150" cy="150" r="5" fill="#c9a227"/>
+  <circle cx="650" cy="150" r="5" fill="#c9a227"/>
+  <circle cx="150" cy="400" r="5" fill="#c9a227"/>
+  <circle cx="650" cy="400" r="5" fill="#c9a227"/>
+</svg>
